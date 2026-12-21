@@ -41,14 +41,14 @@ const qualityFeatures = [
     icon: Package,
     title: "Custom Packaging",
     description:
-      "Flexible packaging solutions — bulk bags, retail packs, and private label options available.",
+      "Flexible packaging solutions: bulk bags, retail packs, and private label options available.",
     color: "red" as const,
   },
   {
     icon: Leaf,
     title: "No Additives",
     description:
-      "100% natural — no preservatives, no artificial colors, no added chemicals.",
+      "100% natural: no preservatives, no artificial colors, no added chemicals.",
     color: "white" as const,
   },
   {

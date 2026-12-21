@@ -65,7 +65,7 @@ export function CTASection() {
               </h2>
 
               <p className="max-w-md text-base leading-relaxed text-text-dark/80 lg:text-lg">
-                BRK Agro is a leading processor and exporter of premium quality frozen food from India — speak with our export team about specifications, packaging, and delivery schedules for your market.
+                BRK Agro is a leading processor and exporter of premium quality frozen food from India. Speak with our export team about specifications, packaging, and delivery schedules for your market.
               </p>
             </motion.div>
 

@@ -44,7 +44,7 @@ export function TrustConsistencyContent() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-text-muted sm:text-base">
-            Every process, every batch — engineered for international quality
+            Every process, every batch: engineered for international quality
             standards.
           </p>
         </div>

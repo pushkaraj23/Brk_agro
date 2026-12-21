@@ -8,9 +8,9 @@ import { CTASection } from "@/components/sections/CTASection";
 import { ColdRoomRentalSection } from "@/components/sections/ColdRoomRentalSection";
 import { pageSocialMetadata } from "@/lib/seo";
 
-const title = "About BRK Agro — Leading Frozen Food Processor & Exporter";
+const title = "About BRK Agro: Leading Frozen Food Processor & Exporter";
 const description =
-  "Learn about BRK Agro — a leading processor and exporter of premium quality frozen food from India — mission, vision, and commitment to uncompromised quality for global consistency.";
+  "Learn about BRK Agro, a leading processor and exporter of premium quality frozen food from India. Mission, vision, and commitment to uncompromised quality for global consistency.";
 
 export const metadata: Metadata = {
   title,

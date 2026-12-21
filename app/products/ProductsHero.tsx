@@ -65,7 +65,7 @@ export function ProductsHero() {
               className="mt-5 max-w-lg text-base leading-relaxed text-text-muted lg:text-lg"
             >
               BRK Agro is a leading processor and exporter of premium quality frozen food from
-              India — explore IQF vegetables and processed formats, packed for
+              India. Explore IQF vegetables and processed formats, packed for
               dependable retail and foodservice performance.
             </motion.p>
 

@@ -4,7 +4,7 @@ import { SectionEdgeOrnament } from "@/components/decorative/SectionEdgeOrnament
 import { CTASection } from "@/components/sections/CTASection";
 import { pageSocialMetadata } from "@/lib/seo";
 
-const title = "Quality Standards — Frozen Food | BRK Agro";
+const title = "Quality Standards: Frozen Food | BRK Agro";
 const description =
   "BRK Agro is a leading processor and exporter of premium quality frozen food from India. Quality systems cover microbiological testing, process control, traceability, documentation, and export-aligned food safety.";
 

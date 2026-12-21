@@ -101,7 +101,7 @@ export function ProductEnquiryForm({
             {productShortName}
           </p>
           <p className="mt-1 text-xs leading-relaxed text-text-muted">
-            Samples, specs, pricing — our team replies within 24 hours.
+            Samples, specs, and pricing. Our team replies within 24 hours.
           </p>
         </div>
       </div>

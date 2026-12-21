@@ -15,7 +15,7 @@ export const defaultOgImage: OgImageSpec = {
   width: 1200,
   height: 630,
   alt:
-    "BRK Agro — leading processor and exporter of premium quality frozen food from India",
+    "BRK Agro: leading processor and exporter of premium quality frozen food from India",
 };
 
 /**

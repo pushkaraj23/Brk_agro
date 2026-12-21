@@ -79,7 +79,7 @@ export function WhyBrkSection() {
 
             <p className="mx-auto max-w-xl text-base leading-relaxed text-text-muted">
               Partner with a leading processor and exporter of premium quality frozen food
-              from India — modern infrastructure, strict quality standards, and a
+              from India: modern infrastructure, strict quality standards, and a
               farm-to-export supply chain you can rely on.
             </p>
           </motion.div>

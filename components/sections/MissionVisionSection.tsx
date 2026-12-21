@@ -54,7 +54,7 @@ export function MissionVisionSection() {
             </h2>
 
             <p className="mx-auto max-w-xl text-base leading-relaxed text-text-dark/80">
-              Guided by uncompromised quality and consistency — the purpose behind
+              Guided by uncompromised quality and consistency: the purpose behind
               our work as a leading processor and exporter of premium quality frozen food
               from India.
             </p>

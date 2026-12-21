@@ -4,7 +4,7 @@ export const companyDescription =
 
 export const siteConfig = {
   name: "BRK Agro",
-  tagline: "Premium Frozen Food — From Farm to Global Markets",
+  tagline: "Premium Frozen Food: From Farm to Global Markets",
   description: `${companyDescription} We operate with advanced freezing technology, hygienic infrastructure, and export-ready packaging for global buyers.`,
   phone: "+91 70309 22272",
   email: "shrikant.magar@brkagro.com",
@@ -70,7 +70,7 @@ export const aboutContent = {
     {
       title: "Long Shelf Life",
       description:
-        "Frozen lines stay in deep freeze; retort packs are shelf-stable — both designed for dependable distribution.",
+        "Frozen lines stay in deep freeze; retort packs are shelf-stable, both designed for dependable distribution.",
     },
   ],
 };
@@ -93,7 +93,7 @@ export const whyBrkFeatures = [
   {
     title: "Trusted Farm Sourcing",
     description:
-      "We work with selected growers so sweet corn arrives at the plant at the right maturity — ready for IQF or retort processing without delay.",
+      "We work with selected growers so sweet corn arrives at the plant at the right maturity, ready for IQF or retort processing without delay.",
   },
   {
     title: "Advanced Freezing Technology",
@@ -103,7 +103,7 @@ export const whyBrkFeatures = [
   {
     title: "Hygienic Processing",
     description:
-      "Corn moves through controlled, sanitized process paths — from intake and cutting to freezing, retort, and packing.",
+      "Corn moves through controlled, sanitized process paths, from intake and cutting to freezing, retort, and packing.",
   },
   {
     title: "Export-Ready Packaging",
@@ -113,7 +113,7 @@ export const whyBrkFeatures = [
   {
     title: "Strict Sorting & Grading",
     description:
-      "Sorting and grading upstream keep only suitable cobs and kernels in the line — supporting uniform finished product.",
+      "Sorting and grading upstream keep only suitable cobs and kernels in the line, supporting uniform finished product.",
   },
   {
     title: "Consistent Quality",
@@ -262,7 +262,7 @@ export const products = [
     slug: "mixed-vegetables",
     tagline: "Balanced Frozen Mix",
     description:
-      "A colorful blend of green peas, carrots, green cut beans, and cauliflower—frozen for versatile cooking applications.",
+      "A colorful blend of green peas, carrots, green cut beans, and cauliflower, frozen for versatile cooking applications.",
     longDescription:
       "Our mixed vegetables combine green peas, carrots, green cut beans, and cauliflower in a balanced IQF blend. They are prepared in a clean, controlled facility with careful grading and process checks, offering convenience, visual appeal, and reliable quality for retail packs and food service recipes.",
     image: "/products/mixed-veggies-refined.png",

@@ -158,7 +158,7 @@ export function QualityAssuranceSection() {
               </span>
             </h1>
             <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-text-muted sm:text-lg">
-              On-line checks, microbiology, and digital QC — engineered for food safety,
+              On-line checks, microbiology, and digital QC, engineered for food safety,
               batch consistency, and export-ready documentation.
             </p>
             <motion.div
@@ -527,7 +527,7 @@ export function QualityAssuranceSection() {
               <span className="text-brand-green">travel</span> with every shipment
             </h3>
             <p className="relative mt-4 max-w-3xl text-base leading-relaxed text-text-muted">
-              Hygiene systems, documentation readiness, and buyer confidence — maintained for domestic and export
+              Hygiene systems, documentation readiness, and buyer confidence, maintained for domestic and export
               partners alike.
             </p>
 

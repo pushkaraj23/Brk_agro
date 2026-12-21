@@ -22,14 +22,14 @@ export async function generateMetadata({
         url: product.image,
         width: 1200,
         height: 630,
-        alt: `${product.name} — BRK Agro`,
+        alt: `${product.name} | BRK Agro`,
       }
     : defaultOgImage;
 
   const socialTitle = `${product.name} | BRK Agro`;
 
   return {
-    title: `${product.name} — Specifications`,
+    title: `${product.name}: Specifications`,
     description: product.description,
     keywords: [
       product.name.toLowerCase(),
@@ -69,7 +69,7 @@ export default async function ProductPage({
     image: product.image
       ? [`${siteUrl}${product.image}`]
       : [`${siteUrl}/brk_logo.png`],
-    category: "Frozen vegetables — corn",
+    category: "Frozen vegetables: corn",
   };
 
   return (

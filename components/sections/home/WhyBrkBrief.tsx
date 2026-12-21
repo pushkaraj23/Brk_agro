@@ -12,7 +12,7 @@ import { Sprout, Snowflake, ShieldCheck, Package, BarChart3, Award, ArrowRight }
 
 const features = [
   { icon: Sprout,      title: "Trusted Farm Sourcing",        desc: "Direct relationships with growers for sweet corn harvested at the right stage for IQF or retort.",     color: "white" },
-  { icon: Snowflake,   title: "Advanced Freezing Technology",  desc: "JBT's latest IQF technology — peak freshness and reliable texture.",  color: "red"   },
+  { icon: Snowflake,   title: "Advanced Freezing Technology",  desc: "JBT's latest IQF technology: peak freshness and reliable texture.",  color: "red"   },
   { icon: ShieldCheck, title: "Hygienic Processing",           desc: "State-of-the-art sanitized facility with strict hygiene protocols.",           color: "white" },
   { icon: Package,     title: "Export-Ready Packaging",        desc: "International-standard packaging for safe transit and extended shelf life.",   color: "red"   },
   { icon: BarChart3,   title: "Strict Sorting & Grading",      desc: "Sorting and grading so only suitable cobs and kernels move forward in the line.",      color: "white" },

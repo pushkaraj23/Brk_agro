@@ -8,7 +8,7 @@ import { ColdRoomRentalSection } from "@/components/sections/ColdRoomRentalSecti
 import { CTASection } from "@/components/sections/CTASection";
 import { pageSocialMetadata } from "@/lib/seo";
 
-const title = "Why BRK Agro — Leading Frozen Food Processor & Exporter";
+const title = "Why BRK Agro: Leading Frozen Food Processor & Exporter";
 const description =
   "BRK Agro is a leading processor and exporter of premium quality frozen food from India. Buyers choose us for farm-linked sourcing, IQF and retort capability, solar-installed facilities, cold room rental, documentation support, and dependable export execution.";
 

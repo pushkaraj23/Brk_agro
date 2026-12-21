@@ -178,16 +178,16 @@ export function Footer() {
                 className="inline-flex rounded-sm outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-green"
               >
                 <LinkedInIcon className={socialIconClass} />
-              
-             <a
-              href={socialLinks.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Visit BRK Agro on Instagram"
-              className="inline-flex rounded-sm outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-green"
-            >
-          <InstagramIcon className={socialIconClass} />
-          </a>
+              </a>
+              <a
+                href={socialLinks.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit BRK Agro on Instagram"
+                className="inline-flex rounded-sm outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-green"
+              >
+                <InstagramIcon className={socialIconClass} />
+              </a>
             </div>
           </div>
         </Container>

@@ -54,14 +54,14 @@ export const metadata: Metadata = {
     siteName: "BRK Agro",
     title: "BRK Agro | Premium Frozen Food from India",
     description:
-      "BRK Agro is a leading processor and exporter of premium quality frozen food from India — trusted processing infrastructure and export-ready operations.",
+      "BRK Agro is a leading processor and exporter of premium quality frozen food from India. Trusted processing infrastructure and export-ready operations.",
     images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "BRK Agro | Premium Frozen Food from India",
     description:
-      "Premium quality frozen food for global buyers, distributors, and food service partners — from a leading processor and exporter in India.",
+      "Premium quality frozen food for global buyers, distributors, and food service partners, from a leading processor and exporter in India.",
     images: [defaultOgImage.url],
   },
   robots: {

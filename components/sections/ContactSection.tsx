@@ -77,7 +77,7 @@ export function ContactSection() {
               <span className="text-brand-red">Partnership</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-text-muted lg:text-lg">
-              Product specifications, pricing, samples, or export enquiries —
+              Product specifications, pricing, samples, or export enquiries,
               our team typically responds within 24 hours.
             </p>
           </motion.div>
