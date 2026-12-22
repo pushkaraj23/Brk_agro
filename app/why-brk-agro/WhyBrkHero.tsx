@@ -10,7 +10,7 @@ import { ChevronRight } from "lucide-react";
 import { heroItem, heroStagger } from "@/lib/animations";
 
 const heroStats = [
-  { value: "9", label: "Product variants" },
+  { value: "8", label: "Product variants" },
   { value: "IQF", label: "Advanced processing" },
   { value: "Export", label: "Documentation ready" },
 ];

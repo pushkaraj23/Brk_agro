@@ -74,7 +74,7 @@ export function ProductsHero() {
               className="mt-7 grid max-w-xl grid-cols-3 gap-3"
             >
               <div className="rounded-xl border border-brand-green/20 bg-brand-green/[.06] px-3 py-3 text-center">
-                <p className="font-display text-xl font-bold text-brand-green-dark">9</p>
+                <p className="font-display text-xl font-bold text-brand-green-dark">8</p>
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-text-muted">Products</p>
               </div>
               <div className="rounded-xl border border-brand-red/20 bg-brand-red/[.05] px-3 py-3 text-center">
